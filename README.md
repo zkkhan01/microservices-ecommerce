@@ -1,2 +1,1 @@
-# microservices-ecommerce
-Microservices E-Commerce Architecture (Real-World: Amazon, Shopify)
+# Microservices E‑Commerce (Gateway + Services)
